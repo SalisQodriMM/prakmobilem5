@@ -93,21 +93,3 @@ class _MusicCard extends State<MusicScreen> {
     );
   }
 }
-
-
-              // children: [
-              //   Container(
-              //     padding: const EdgeInsets.all(12),
-              //     child: Column(
-              //       mainAxisAlignment: MainAxisAlignment.end,
-              //       children: [
-              //         const ListTile(
-              //           leading: Icon(Icons.album, color: Colors.white),
-              //           title: Text('Di sini ada judul lagu'),
-              //           subtitle: Text('di sini ada nama artis'),
-              //         ),
-              //         Icon(Icons.favorite_border, color: Colors.white),
-              //       ],
-              //     ),
-              //   ),
-              // ],
